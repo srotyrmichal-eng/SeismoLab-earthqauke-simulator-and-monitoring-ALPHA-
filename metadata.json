@@ -1,0 +1,6 @@
+{
+  "name": "SeismoLab — Simulátor zemětřesení",
+  "description": "Interaktivní simulátor zemětřesení inspirovaný GlobalQuake a JQuake: vytvářejte vlastní epicentra, měňte magnitudu a hloubku, sledujte šíření P a S vln, radarovou detekci stanic, živé seismografy a včasná varování EEW.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
